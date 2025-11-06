@@ -6,11 +6,9 @@ import { AppProviders } from './app/providers';
 import { AppRouter } from './app/router';
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <BrowserRouter>
-      <AppProviders>
-        <AppRouter />
-      </AppProviders>
-    </BrowserRouter>
-  </StrictMode>
+  <BrowserRouter>
+    <AppProviders>
+      <AppRouter />
+    </AppProviders>
+  </BrowserRouter>
 );
